@@ -95,3 +95,7 @@ cd athan-prayer-times-app
 Kota didaftarkan di [Sources/PrayerTimes.swift](Sources/PrayerTimes.swift). Saat ini app hanya mendukung WIB, jadi kota di zona waktu lain butuh perubahan tambahan.
 
 Menemukan bug atau jadwal yang meleset? [Buat issue](https://github.com/achdiathadit/athan-prayer-times-app/issues) dan sertakan kota, tanggal, serta versi macOS.
+
+## Lisensi
+
+[MIT](LICENSE). Kamu bebas memakai, mengubah, dan membagikan kodenya selama pemberitahuan hak ciptanya tetap disertakan.
